@@ -1,6 +1,7 @@
 # Developer Guidelines
 
 ### Build Details
+A page containing old instructions for building the compiled XOPs for SANS Analysis functions, Monte Carlo simulation, and for reading Event Mode data. If you need to re-compile the XOPs, please contact the developers.
 
 ### Repository Conventions
 
