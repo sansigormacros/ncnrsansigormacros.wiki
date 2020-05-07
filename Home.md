@@ -26,21 +26,13 @@ As always, these initiatives are driven by the needs and suggestions from facili
 
 ### [Release notes](https://github.com/krzywon/ncnrsansigormacros/wiki/ReleaseNotes) for previous versions
 
-There are also tips and tools for those using the repository:
-Developer Guidelines
+### Links to tips and tools for those using the repository:
+[Developer Guidelines](https://github.com/krzywon/ncnrsansigormacros/wiki/DeveloperGuidelines)
 
-Build Details
 
-Documentation of Repository Conventions and Details
+### SANS Reduction and Analysis Web Page
 
-Documentation of Code Naming Schemes and Data Output Formats
-
-For details of the canSAS XML data format:
-​http://www.smallangles.net/wgwiki/index.php/cansas1d_documentation
-
-SANS Reduction and Analysis Web Page
-
-​NCNR SANS Reduction
+[​NCNR SANS Reduction](https://www.nist.gov/ncnr/data-reduction-analysis/sans-software)
 
 Please contact Steve Kline (​Steven.kline@nist.gov ) with any questions.
 
