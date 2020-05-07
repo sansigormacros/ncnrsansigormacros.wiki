@@ -11,23 +11,23 @@ The 1D output files of reduced SANS data are of the format below. There is a hea
 (only a snippet of the file is shown here)
 
 
-FILE: SILIC009.SA3_SRK_S109		 CREATED: Thu, May 8, 2008 5:09:28 PM
-LABEL: Silica 2 pct in D2O Scatt 1.3M                              
-MON CNT   LAMBDA   DET ANG   DET DIST   TRANS   THICK   AVE   STEP
-1e+08  6       20     1.33     0.72501     0.2C   1
-BCENT(X,Y)   A1(mm)   A2(mm)   A1A2DIST(m)   DL/L   BSTOP(mm)   DET_TYP 
-106.8  64.59  50    3    5.4675    0.142    50.8    ORNL  
-SAM: SILIC009.SA3_SRK_S109
-BGD: SILIC004.SA3_SRK_S104,
-EMP: SILIC003.SA3_SRK_S103,
-DIV: PLEX_2NOV2007_NG3.DIV,
-MASK: DEFAULT.MASK,
-ABS Parameters (3-6): TSTAND=1;DSTAND=1;IZERO=1.2409e+05;XSECT=1
-Average Choices: AVTYPE=Circular;SAVE=Yes;NAME=Auto;PLOT=Yes;
-The 6 columns are | Q (1/A) | I(Q) (1/cm) | std. dev. I(Q) (1/cm) | sigmaQ | meanQ | ShadowFactor|
-       0.001968        0.005782       0.0006038         0.00196        0.003581           1e-10
-       0.005905        0.005617       0.0006021        0.002647        0.006443           1e-10
-       0.009842         0.00543       0.0005732         0.00289         0.02377       1.904e-12
+    FILE: SILIC009.SA3_SRK_S109		 CREATED: Thu, May 8, 2008 5:09:28 PM
+    LABEL: Silica 2 pct in D2O Scatt 1.3M                              
+    MON CNT   LAMBDA   DET ANG   DET DIST   TRANS   THICK   AVE   STEP
+    1e+08  6       20     1.33     0.72501     0.2C   1
+    BCENT(X,Y)   A1(mm)   A2(mm)   A1A2DIST(m)   DL/L   BSTOP(mm)   DET_TYP 
+    106.8  64.59  50    3    5.4675    0.142    50.8    ORNL  
+    SAM: SILIC009.SA3_SRK_S109
+    BGD: SILIC004.SA3_SRK_S104,
+    EMP: SILIC003.SA3_SRK_S103,
+    DIV: PLEX_2NOV2007_NG3.DIV,
+    MASK: DEFAULT.MASK,
+    ABS Parameters (3-6): TSTAND=1;DSTAND=1;IZERO=1.2409e+05;XSECT=1
+    Average Choices: AVTYPE=Circular;SAVE=Yes;NAME=Auto;PLOT=Yes;
+    The 6 columns are | Q (1/A) | I(Q) (1/cm) | std. dev. I(Q) (1/cm) | sigmaQ | meanQ | ShadowFactor|
+        0.001968        0.005782       0.0006038         0.00196        0.003581           1e-10
+        0.005905        0.005617       0.0006021        0.002647        0.006443           1e-10
+        0.009842         0.00543       0.0005732         0.00289         0.02377       1.904e-12
         0.01378        0.005915       0.0006046        0.002903         0.02387       4.252e-07
         0.01771         0.01961         0.00849        0.002934         0.02407        0.001849
         0.02165          0.5348          0.1079        0.003038         0.02458          0.1889
