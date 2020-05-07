@@ -1,4 +1,4 @@
-# This page has information describing the details of the output data formats
+This page descriptions of the details of the output data formats
 
 
 ### File output formats for pinhole SANS
