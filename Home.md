@@ -20,11 +20,11 @@ Previous versions of the package and tickets for issues can be found at the [old
 
 
 Instructions for VSANS Reduction in current release package
-[VSANS Reduction Documentation] (http://danse.chem.utk.edu/trac/export/1144/sans/Dev/tags/VSANS_Reduction_Documentation.pdf)
+[VSANS Reduction Documentation](http://danse.chem.utk.edu/trac/export/1144/sans/Dev/tags/VSANS_Reduction_Documentation.pdf)
 
 For a listing of what's been added up to the version 7.98 release:
 
-[Release Notes -- vers. 7.85 to 7.98] (https://github.com/krzywon/ncnrsansigormacros/wiki/ReleaseNotesv7p98)
+[Release Notes -- vers. 7.85 to 7.98](https://github.com/krzywon/ncnrsansigormacros/wiki/ReleaseNotesv7p98)
 For a complete listing of what's been added up to the version 7.85 release:
 
 Release Notes -- vers. 7.20 to 7.85
