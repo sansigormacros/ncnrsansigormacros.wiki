@@ -13,13 +13,14 @@ Another initiative in conjunction with the scattering community is to produce re
 As always, these initiatives are driven by the needs and suggestions from facility users. Our aim is to enhance the suite of tools available to our users in order to permit faster, more complex analyses of their scattering data than are currently possible.
 
 
-
-Previous release package - Version 7.98 - December 11, 2019
-
 The current releases of the macros include support for the newly-commissioned VSANS instrument. Since the instrument is so new, the software is constantly being improved. If you use the VSANS instrument, please check back often to be sure that you are using the latest version of the software.
 
+Previous versions of the package and tickets for issues can be found at the [old SVN trac site](http://danse.chem.utk.edu/trac/wiki/WikiStart). Tickets are currently still tracked there, but all future updates will be made available on this site.
+
+
+
 Instructions for VSANS Reduction in current release package
-VSANS Reduction Documentation
+[VSANS Reduction Documentation] (http://danse.chem.utk.edu/trac/export/1144/sans/Dev/tags/VSANS_Reduction_Documentation.pdf)
 
 For a listing of what's been added up to the version 7.98 release:
 
