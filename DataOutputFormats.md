@@ -1,10 +1,4 @@
-# This page has information describing the flow of programs, naming conventions, and details of the output data formats
-
-### Description of the requirements for a single model function
-Analysis Model Format
-
-### Description of threading
-Threading a Model Calculation
+# This page has information describing the details of the output data formats
 
 ### File output formats for pinhole SANS
 * 1-D I(Q) output
