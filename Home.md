@@ -22,6 +22,8 @@ Previous versions of the package and tickets for issues can be found at the [old
 Instructions for VSANS Reduction in current release package
 [VSANS Reduction Documentation](http://danse.chem.utk.edu/trac/export/1144/sans/Dev/tags/VSANS_Reduction_Documentation.pdf)
 
+Video Tutorials for Installing the package, plus using many of its features are located on the [Video documentation page](https://www.nist.gov/ncnr/sans-usans-reduction-video-tutorials)
+
 For a listing of what's been added up to the version 7.98 release:
 
 [Release Notes -- vers. 7.85 to 7.98](https://github.com/krzywon/ncnrsansigormacros/wiki/ReleaseNotesv7p98)
