@@ -14,3 +14,4 @@ A page containing [old instructions](https://github.com/krzywon/ncnrsansigormacr
 
 ### canSAS XML Data Format
 - [Documentation of the XML data format](http://www.smallangles.net/wgwiki/index.php/cansas1d_documentation)
+This link appears to be broken (2020). Look for a proper link.
