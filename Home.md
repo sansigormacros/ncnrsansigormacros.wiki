@@ -1,4 +1,4 @@
-# Welcome to the Trac site for NCNR SANS Software
+# Welcome to the Git site for NCNR SANS Software
 
 This wiki and subversion repository browser are for software developed and managed by the SANS group at the NIST Center for Neutron Scattering.
 
@@ -19,20 +19,18 @@ As always, these initiatives are driven by the needs and suggestions from facili
 
 
 
-### Instructions for VSANS Reduction in current release package
+* Instructions for VSANS Reduction in current release package
 [VSANS Reduction Documentation](http://danse.chem.utk.edu/trac/export/1144/sans/Dev/tags/VSANS_Reduction_Documentation.pdf)
 
-### Video Tutorials for Installing the package, plus using many of its features are located on the [Video documentation page](https://www.nist.gov/ncnr/sans-usans-reduction-video-tutorials)
+* Video Tutorials for Installing the package, plus using many of its features are located on the [Video documentation page](https://www.nist.gov/ncnr/sans-usans-reduction-video-tutorials)
 
-### [Release notes](https://github.com/krzywon/ncnrsansigormacros/wiki/ReleaseNotes) for previous versions
+* [Release notes](https://github.com/krzywon/ncnrsansigormacros/wiki/ReleaseNotes) for previous versions
 
-### Links to tips and tools for those using the repository:
+* Links to tips and tools for those using the repository:
 [Developer Guidelines](https://github.com/krzywon/ncnrsansigormacros/wiki/DeveloperGuidelines)
 
 
-### SANS Reduction and Analysis Web Page
-
-[​NCNR SANS Reduction](https://www.nist.gov/ncnr/data-reduction-analysis/sans-software)
+* [SANS Reduction and Analysis Web Page](https://www.nist.gov/ncnr/data-reduction-analysis/sans-software)
 
 Please contact Steve Kline (​Steven.kline@nist.gov ) with any questions.
 
