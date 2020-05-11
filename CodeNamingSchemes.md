@@ -1,1 +1,0 @@
-# Code Naming Schemes
