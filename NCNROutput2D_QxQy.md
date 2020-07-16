@@ -1,6 +1,6 @@
 The 2D "QxQy ASCII" output files of SANS data are of the format below. Based on the instrument settings, each pixel of the 2D detector data is converted into Qx and Qy. The 2D detector is a normal XY coordinate system when viewed from the neutron source. Qx and Qy both positive is a point in the upper right quadrant and both negative is a point in the lower left quadrant. What corrections have been applied to the data depend on what (if any) reduction steps were applied before exporting the file.
 
-In each file there is a header of information describing the sample information (gleaned from the raw data file) and information about the processing steps that were taken to generate the reduced data file. The data is in a 8-column format where the 8 columns are:
+In each file there is a header of information describing the sample information (gleaned from the raw data file) and information about the processing steps that were taken to generate the reduced data file. The data is in a 9-column format where the 9 columns are:
 
 1.  Qx (1/Angstrom)
 1.  Qy (1/Angstrom)
@@ -10,6 +10,7 @@ In each file there is a header of information describing the sample information 
 1.  SigmaQ Parallel (1/A)
 1.  SigmaQ Perpendicular (1/A)
 1.  fs Beamstop Shadow factor (0,1]
+1.  mask (0|1)
 
 Note that the Q-values are set up (naturally) on an XY grid. The resolution function is most conveniently defined at each XY value in terms of the orthogonal directions - parallel to Q and perpendicular to Q.
 
