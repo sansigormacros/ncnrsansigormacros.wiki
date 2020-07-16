@@ -5,7 +5,7 @@ In each file there is a header of information describing the sample information 
 1.  Qx (1/Angstrom)
 1.  Qy (1/Angstrom)
 1.  I(Qx,Qy) (1/cm)
-1.  err I(QxQy?) (1/cm)
+1.  err I(QxQy) (1/cm)
 1.  Qz (1/A)
 1.  SigmaQ Parallel (1/A)
 1.  SigmaQ Perpendicular (1/A)
