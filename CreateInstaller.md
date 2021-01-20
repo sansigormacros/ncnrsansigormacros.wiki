@@ -12,8 +12,10 @@ open 3 files:
 - then ADOPT the two procedure files
 - (don't use Adopt All..., you'll get into trouble this way)
 
-- then add a line to the built-in procedure window:
+- then add two lines to the built-in procedure window:
 AskUserToKillHelp()
+DoIgorMenu "Control" "Retrieve All Windows"
+
 
 To run on startup, to allow the user to kill the old help files (if any) so that the installation will proceed without any OS errors from trying to move files in use.
 
