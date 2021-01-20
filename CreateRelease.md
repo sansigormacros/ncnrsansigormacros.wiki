@@ -6,7 +6,7 @@ Creating a release version
 
 Version strings
 - two files: InstalledVersion.txt in the NCNR_User_Procedures
-- CurrentVersion.txt on webster (the same exact format as InstalledVersion.txt)
+- Current Release Version Number wiki page here on github (version=a.bc)
 
 Make sure that they match, and give the correct answer (fix the version in the release tag if necessary)
 
