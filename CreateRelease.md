@@ -4,10 +4,13 @@
 * - two files: InstalledVersion.txt in the NCNR_User_Procedures
 * - Current Release Version Number wiki page here on github (version==a.bc)
 
+**Do the final commit/merge cycle**
+  
+     Be sure that master is correct at this point
 
 **Tag the current version** (the one checked out locally, do this on your computer)
   
-   change 7.99 to the current version number, of course
+      (change 7.99 to the current version number, of course)
   
    `$ git tag -a v7.99 -m "version 7.99 release"`
   
