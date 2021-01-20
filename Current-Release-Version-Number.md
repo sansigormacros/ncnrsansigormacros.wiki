@@ -1,1 +1,3 @@
-version = 8.01
+version=8.01
+
+enter the version number with no spaces around the equal sign
