@@ -14,9 +14,9 @@ open 3 files:
 
 - then add two lines to the built-in procedure window:
 
-AskUserToKillHelp()
+   AskUserToKillHelp()
 
-DoIgorMenu "Control" "Retrieve All Windows"
+   DoIgorMenu "Control" "Retrieve All Windows"
 
 
 
