@@ -7,7 +7,7 @@ open 3 files:
 1. NCNR_Install.ipf
 1. FilesToRemove++.itx
 
-- The "FilesToRemove" is a set of Igor text waves with all of the likely names and locations of old installations that must be removed to avoid compatibility conflicts with the new version. There are separate lists for files and folders in the Igor Extensions, Igor Help Files, and User Procedures folder. These three files are under svn in Analysis/Models/Packages?
+- The "FilesToRemove" is a set of Igor text waves with all of the likely names and locations of old installations that must be removed to avoid compatibility conflicts with the new version. There are separate lists for files and folders in the Igor Extensions, Igor Help Files, and User Procedures folder. These three files are under git in Common/Installer?
 - then open the installerPanel()
 - then ADOPT the two procedure files
 - (don't use Adopt All..., you'll get into trouble this way)
