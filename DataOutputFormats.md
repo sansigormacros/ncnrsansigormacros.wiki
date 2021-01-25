@@ -19,7 +19,7 @@ This page descriptions of the details of the output data formats
 * [1D Pinhole with Super White Beam](https://github.com/krzywon/ncnrsansigormacros/wiki/VSANSOutput1D_SWB)
 
 
-### canSAS data output formats:
+### canSAS data output formats (SANS, USANS, and VSANS):
 * [Examples of canSAS output formats](http://cansas-org.github.io/canSAS2012/examples.html)
   
 _These are the canSAS output formats as defined in 2012. Descriptions of the XML 1D output format and the HDF5/Nexus 2D output format are given at the canSAS link above. These output formats have been implemented in the macros are available for al instruments._
