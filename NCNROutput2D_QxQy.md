@@ -2,7 +2,7 @@ The 2D "QxQy ASCII" output files of SANS data are of the format below. Based on 
 
 In each file there is a header of information describing the sample information (gleaned from the raw data file) and information about the processing steps that were taken to generate the reduced data file. The data is in a 8-column format where the 8 columns are:
   
-_Note that the VSANS output files are 9-columns, with the 9th column being the mask (0|1) where 1 means that the pixel is to be masked and 0 means that the pixel is to be used._
+_Note that the VSANS output files are 9-columns, with the 9th column being the mask (0|1) where 1 means that the pixel is to be masked and 0 means that the pixel is to be used. Each VSANS detector panel is written as a separate data file. If a single output file with a unified 2D detector is desired, use the NXcanSAS 2D output format._
   
 1.  Qx (1/Angstrom)
 1.  Qy (1/Angstrom)
