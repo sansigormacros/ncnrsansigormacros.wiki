@@ -47,6 +47,7 @@ Get all of the commit notes – go to the branch, and look for the button to “
 
 
 **Then, only after you've fully tested the release package and installer:**
+  
 **Locally set up for the next development version:**
 * Pull the new ReadMe.md version locally
 * Make a new branch
