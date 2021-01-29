@@ -41,14 +41,15 @@ Get all of the commit notes – go to the branch, and look for the button to “
 * Upload the zip file of the release package
 * “Publish Release”
 
-**Then locally set up for the next development version:**
-* Pull the new ReadMe.md version locally
-* Make a new branch
-* Update the new version number (+ 0.01) in V_Includes.ipf
-
 **if you make a mistake with a release**
 * -you can go to GitHub and delete the release
 * -you can also delete the tag from GitHub (although it will remain on the local PC – I need to figure out how to delete that.
 
+
+**Then, only after you've fully tested the release package and installer:**
+**Locally set up for the next development version:**
+* Pull the new ReadMe.md version locally
+* Make a new branch
+* Update the new version number (+ 0.01) in V_Includes.ipf
 
 
